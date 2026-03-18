@@ -1,2 +1,2 @@
 connexion[swagger-ui]==2.7.0
-dynaconf==2.2.3
+dynaconf==3.2.13
